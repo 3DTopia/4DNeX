@@ -9,9 +9,11 @@
     <a href='https://frozenburning.github.io/' target='_blank'>Zhaoxi Chen</a><sup>1*</sup>&emsp;
     <a href='http://tqtqliu.github.io/' target='_blank'>Tianqi Liu</a><sup>1*</sup>&emsp;
     <a href='https://zhuolong3.github.io/' target='_blank'>Long Zhuo</a><sup>2*</sup>&emsp;   
-    <a href='https://jiawei-ren.github.io/' target='_blank'>Jiawei Ren</a><sup>1</sup>&emsp; <br>
+    <a href='https://jiawei-ren.github.io/' target='_blank'>Jiawei Ren</a><sup>1</sup>&emsp;
     <a href='https://zeng-tao.github.io/' target='_blank'>Zeng Tao</a><sup>2</sup>&emsp;
-    <a href='https://scholar.google.com/citations?hl=zh-CN&user=rI0fhugAAAAJ' target='_blank'>He Zhu</a><sup>2</sup>&emsp;
+    <a href='https://scholar.google.com/citations?hl=zh-CN&user=rI0fhugAAAAJ' target='_blank'>He Zhu</a><sup>2</sup>&emsp; <br>
+    <a href='https://www.linkedin.com/in/qifeng-liang/' target='_blank'>Qifeng Liang</a><sup>3</sup>&emsp;
+    <a href='https://www.linkedin.com/in/hanfei-humphrey-zhao/' target='_blank'>Hanfei Zhao</a><sup>4</sup>&emsp;
     <a href='https://hongfz16.github.io/' target='_blank'>Fangzhou Hong</a><sup>1</sup>&emsp;
     <a href='https://scholar.google.com/citations?user=lSDISOcAAAAJ&hl=zh-CN' target='_blank'>Liang Pan</a><sup>2†</sup>&emsp;
     <a href='https://liuziwei7.github.io/' target='_blank'>Ziwei Liu</a><sup>1†</sup>
@@ -19,7 +21,9 @@
 <div>
 <div align="center">
     <sup>1</sup>Nanyang Technological University&emsp;
-    <sup>2</sup>Shanghai AI Laboratory
+    <sup>2</sup>Shanghai AI Laboratory<br>
+    <sup>3</sup>University of California, San Diego&emsp;
+    <sup>4</sup>Duke University
 </div>
 <div align="center">
 <sup>*</sup>Equal Contribution&emsp;  <sup>†</sup>Corresponding Authors
@@ -195,7 +199,7 @@ If you find our work useful for your research, please consider citing our paper:
 ```
 @article{chen20254dnex,
     title={4DNeX: Feed-Forward 4D Generative Modeling Made Easy},
-    author={Chen, Zhaoxi and Liu, Tianqi and Zhuo, Long and Ren, Jiawei and Tao, Zeng and Zhu, He and Hong, Fangzhou and Pan, Liang and Liu, Ziwei},
+    author={Chen, Zhaoxi and Liu, Tianqi and Zhuo, Long and Ren, Jiawei and Tao, Zeng and Zhu, He and Liang, Qifeng and Zhao, Hanfei and Hong, Fangzhou and Pan, Liang and Liu, Ziwei},
     journal={arXiv preprint arXiv:2508.13154},
     year={2025}
 }
